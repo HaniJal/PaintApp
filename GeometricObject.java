@@ -2,8 +2,6 @@ import javafx.scene.paint.Color;
 
 /**
  * The parent class for Circle and Rectangle.
- *
- * @author Sam Scott
  */
 public abstract class GeometricObject implements Drawable {
 
